@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: palevioletred;
+}
+
+.subscription-content {
+    padding: 50px;
+    background-color: #111;
+    border-radius: 20px;
+    color: palevioletred;
+    border: 2px solid palevioletred;
+    text-align: center;
+    width: 500px;
+}
+
+.subscription-content h2{
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.subscription-form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.subscription-form input[type="email"]{
+    padding: 14px;
+    border: 1px solid palevioletred;
+    background-color: #111;
+    border-radius: 5px;
+    color: palevioletred;
+}
+
+.subscription-form input[type="email"]::placeholder{
+    color: pink;
+}
+
+.subscription-form button{
+    padding: 12px;
+    background-color: palevioletred;
+    font-weight: bold;
+    font-size: larger;
+    text-align: center;
+    border-radius: 5px;
+    border-color: #111;
+    border: 1px solid#111;
+    cursor: pointer;
+}
+
+.subscription-form button::hover{
+    background-color: palevioletred;
+}
+
+.details{
+    text-align: center;
+    font-size: 16px;
+    color: pink;
+}
